@@ -1,0 +1,24 @@
+=== SPAM MESSAGES ===
+
+1. `CONGRATULATIONS! You have been selected as the winner of a $1,000 Walmart Gift Card. Click here to claim your prize now before it expires!
+`
+2. URGENT: Your PayPal account has been temporarily suspended due to suspicious activity. Please log in immediately at http://paypal-secure-update.com to verify your identity.
+
+3. Limited time offer! Get 80% off all Rolex watches today only. Free shipping worldwide. Buy now!
+
+4. Get a personal loan up to $50,000 with 0% interest! No credit check required. Reply 'YES' to apply instantly.
+
+5. Urgent! call 09066350750 from your landline. Your complimentary 4* Ibiza Holiday or 10,000 cash await collection.
+
+
+=== HAM (NORMAL) MESSAGES ===
+
+1. Hi team, a quick reminder that our weekly sync is scheduled for tomorrow at 10 AM. Please make sure to update your project status on Jira before the meeting. Thanks!
+
+2. Hey man, are we still on for lunch later today? Let me know what time works best for you!
+
+3. Your Amazon package containing 'Wireless Keyboard' has been delivered. It was left at the front porch. Thank you for shopping with us!
+
+4. I'm running about 5 minutes late, traffic is crazy. See you soon!
+
+5. Hello, this is an automated confirmation that your password was successfully changed on 2023-10-25. If you did not make this change, please contact support immediately.
